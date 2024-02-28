@@ -1,0 +1,1 @@
+Visit <https://docs.ybw0014.dev/slimefun-translation/>
